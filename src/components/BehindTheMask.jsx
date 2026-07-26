@@ -316,10 +316,10 @@ export default function BehindTheMask() {
                 whileTap={{ scale: 0.97 }}
                 className="label-mono mt-12 border border-accent bg-accent/10 px-10 py-4 text-sm text-foreground transition-colors hover:bg-accent hover:text-ink"
               >
-                ACTIVATE CAMERA
+                REVEAL
               </motion.button>
               <p className="label-mono mx-auto mt-6 max-w-sm text-[10px] leading-relaxed text-muted/70">
-                YOUR CAMERA STAYS ON YOUR DEVICE. NOTHING IS RECORDED OR UPLOADED.
+                LOADING MAY TAKE A FEW MOMENTS
               </p>
             </motion.div>
           )}
