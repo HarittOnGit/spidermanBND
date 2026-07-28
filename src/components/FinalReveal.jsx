@@ -135,6 +135,14 @@ export default function FinalReveal() {
               <Play size={14} />
               WATCH THE TRAILER
             </button>
+            <a
+            href="https://spideytracker.net/intl/in/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="label-mono flex items-center justify-center gap-2 border border-white/20 px-8 py-4 text-xs text-foreground transition-colors hover:border-accent hover:text-accent"
+          >
+            SPIDEY TRACKER
+          </a>
 
             {/* EXPERIENCE AGAIN */}
             <button
