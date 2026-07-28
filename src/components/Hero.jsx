@@ -2,8 +2,8 @@ import { useRef } from "react"
 import { motion, useScroll, useTransform, useReducedMotion } from "framer-motion"
 import { ChevronDown } from "lucide-react"
 import skyline from "../assets/city/skyline-night.png"
-import silhouette from "../assets/spider-man/rooftop-silhouette.png"
-import heroFigure from "../assets/spider-man/hero-figure.png"
+import silhouette from "../assets/spider-man/rooftop-silhouette.jpg"
+import heroFigure from "../assets/spider-man/hero-figure.jpg"
 import Particles from "./Particles.jsx"
 
 export default function Hero() {
